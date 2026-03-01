@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "title": "Cara Mencegah Serangan Jantung Sejak Dini",
+        "content": "Gaya hidup sehat, olahraga rutin, dan menghindari stres dapat membantu mencegah serangan jantung.",
+        "created_at": "2025-03-14"
+    },
+    {
+        "id": 2,
+        "title": "Manfaat Makanan Kaya Omega-3 untuk Jantung",
+        "content": "Omega-3 dalam ikan salmon, kacang-kacangan, dan biji chia membantu menjaga kesehatan jantung.",
+        "created_at": "2025-03-14"
+    }
+]
